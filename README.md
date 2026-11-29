@@ -87,7 +87,7 @@ STALMAS is closed source. This repository is the public place to:
 
 Documentation and community files:
 - [Demo guide](docs/demo.md) · [Free vs Pro](docs/free-vs-pro.md) · [FAQ](docs/faq.md) · [Privacy](docs/privacy.md) · [Tester program](docs/testers.md)
-- [Roadmap](ROADMAP.md) · [Changelog](CHANGELOG.md) · [v1.0.0-beta.2 release notes](docs/releases/v1.0.0-beta.2.md)
+- [Roadmap](ROADMAP.md) · [Changelog](CHANGELOG.md) · [v1.0.0-beta.4 release notes](docs/releases/v1.0.0-beta.4.md)
 - [Contributing](CONTRIBUTING.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [Support](SUPPORT.md) · [Web docs](https://stalmas.app/en/docs/)
 
 ## Requirements
