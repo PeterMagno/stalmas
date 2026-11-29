@@ -87,7 +87,7 @@ STALMAS es de código cerrado. Este repositorio es el lugar público para:
 
 Documentos del repositorio y comunidad:
 - [Guía de demo](docs/demo.es.md) · [Free vs Pro](docs/free-vs-pro.es.md) · [FAQ](docs/faq.es.md) · [Privacidad](docs/privacy.es.md) · [Programa de testers](docs/testers.es.md)
-- [Hoja de ruta](ROADMAP.es.md) · [Changelog](CHANGELOG.md) · [Notas v1.0.0-beta.2](docs/releases/v1.0.0-beta.2.es.md)
+- [Hoja de ruta](ROADMAP.es.md) · [Changelog](CHANGELOG.md) · [Notas v1.0.0-beta.4](docs/releases/v1.0.0-beta.4.es.md)
 - [Cómo contribuir](CONTRIBUTING.es.md) · [Código de conducta](CODE_OF_CONDUCT.md) · [Soporte](SUPPORT.es.md) · [Manuales web](https://stalmas.app/es/docs/)
 
 ## Requisitos

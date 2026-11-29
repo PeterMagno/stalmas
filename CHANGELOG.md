@@ -3,7 +3,19 @@
 All notable changes to STALMAS are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
-Release notes for testers: [v1.0.0-beta.2](docs/releases/v1.0.0-beta.2.md) ([Español](docs/releases/v1.0.0-beta.2.es.md)).
+Release notes for testers: [v1.0.0-beta.4](docs/releases/v1.0.0-beta.4.md) ([Español](docs/releases/v1.0.0-beta.4.es.md)).
+
+## [1.0.0-beta.4] — closed testing (Google Play, versionCode 12)
+
+Includes the changes of beta.3, which was not released to closed testing.
+
+### Changed
+- Portainer "API Key" is now **Access token (API key)**, with in-app help for SSO, OIDC and 2FA accounts; surrounding spaces are trimmed.
+- Background monitoring has a time budget per check and shorter timeouts, and warns when Android may pause it to save battery.
+
+### Fixed
+- AI chat showed raw LaTeX instead of readable symbols.
+- The access token help went off screen.
 
 ## [1.0.0-beta.2] — closed testing (Google Play, versionCode 10)
 
