@@ -3,7 +3,36 @@
 All notable changes to STALMAS are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
-Release notes for testers: [v1.0.0-beta.4](docs/releases/v1.0.0-beta.4.md) ([Español](docs/releases/v1.0.0-beta.4.es.md)).
+Release notes for testers: [v1.0.0-beta.7](docs/releases/v1.0.0-beta.7.md) ([Español](docs/releases/v1.0.0-beta.7.es.md)).
+
+## [1.0.0-beta.7] — closed testing (Google Play, versionCode 15)
+
+### Added
+- Docker Swarm with several nodes (Portainer Agent): volumes and images from all nodes with per-node deletion and cleanup, and stacks created from the command line shown as External, read-only.
+
+### Fixed
+- In Swarm, container details, logs, stats, actions and console failed on nodes other than the one answering (403, 404, 500).
+- Dashboard "Stopped" and "Running" now open the filtered list; large counts fit inside the ring.
+- The container list keeps its scroll position.
+- The local model download notification stayed at 99%, and chatting during the download showed a contradictory error.
+- Turning off device details in a report removes the whole block; errors shown on screen are included in recent events.
+
+### Known issues
+- In Swarm, `ingress` and `docker_gwbridge` are listed as unused networks.
+
+## [1.0.0-beta.6] — closed testing (Google Play, versionCode 14)
+
+### Changed
+- Leaving the form after a failed connection (Portainer or Linux SSH) now asks whether to keep editing, discard or save without verifying. A Linux server saved this way shows "Unverified".
+
+## [1.0.0-beta.5] — closed testing (Google Play, versionCode 13)
+
+### Added
+- Pull to refresh on Servers, showing the error when a server is down.
+
+### Fixed
+- An environment could stay DOWN after recovering until the app was closed.
+- The widget setup screen now respects the system bars.
 
 ## [1.0.0-beta.4] — closed testing (Google Play, versionCode 12)
 

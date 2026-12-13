@@ -13,7 +13,7 @@ body:
     attributes:
       label: App version
       description: Settings → About & legal
-      placeholder: 1.0.0-beta.2
+      placeholder: 1.0.0-beta.7
     validations:
       required: true
   - type: input
