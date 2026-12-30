@@ -3,7 +3,17 @@
 All notable changes to STALMAS are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
-Release notes for testers: [v1.0.0-beta.7](docs/releases/v1.0.0-beta.7.md) ([Español](docs/releases/v1.0.0-beta.7.es.md)).
+Release notes for testers: [v1.0.0-beta.8](docs/releases/v1.0.0-beta.8.md) ([Español](docs/releases/v1.0.0-beta.8.es.md)).
+
+## [1.0.0-beta.8] — closed testing (Google Play, versionCode 16)
+
+### Changed
+- "Allow self-signed certificates" now also works on public hosts: the app asks you to trust the certificate fingerprint (SHA-256) the first time and warns if it changes.
+
+### Fixed
+- In Swarm, `ingress` and `docker_gwbridge` are treated as system networks.
+- Images without a tag but with a digest are no longer shown as dangling.
+- The Start/Stop progress bar stays until the new state is shown.
 
 ## [1.0.0-beta.7] — closed testing (Google Play, versionCode 15)
 
