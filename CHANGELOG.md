@@ -3,7 +3,13 @@
 All notable changes to STALMAS are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
-Release notes for testers: [v1.0.0-beta.8](docs/releases/v1.0.0-beta.8.md) ([Español](docs/releases/v1.0.0-beta.8.es.md)).
+Release notes for testers: [v1.0.0-beta.9](docs/releases/v1.0.0-beta.9.md) ([Español](docs/releases/v1.0.0-beta.9.es.md)).
+
+## [1.0.0-beta.9] — closed testing (Google Play, versionCode 17)
+
+### Fixed
+- Importing a local model file that cannot be used for chat now shows a message and refreshes the installed list.
+- Hugging Face downloads with the generic file name `model` are saved with the author and repository name, so they no longer overwrite each other.
 
 ## [1.0.0-beta.8] — closed testing (Google Play, versionCode 16)
 
